@@ -1,2 +1,7 @@
+:---: <img width="400" height="400" alt="638047538942513383" src="https://github.com/user-attachments/assets/f4db5a5c-edf8-4918-a237-04bdf85b01aa" />
+
+---
+
 Welcome to the voodoo-casting-bar wiki!
-<img width="512" height="512" alt="Logo_Letters_Black_White_2" src="https://github.com/user-attachments/assets/a84caf7a-0a55-4db8-95e8-c580cb5feccb" />
+
+

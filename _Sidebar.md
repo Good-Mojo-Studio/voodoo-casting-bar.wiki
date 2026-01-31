@@ -1,1 +1,3 @@
 [Voodoo Casting Bar](https://github.com/Good-Mojo-Studio/voodoo-casting-bar/wiki/Voodoo-Casting-Bar)
+
+[Explaining the options](https://github.com/Good-Mojo-Studio/voodoo-casting-bar/wiki/Options-for-the-Voodoo-Casting-Bar)

@@ -34,3 +34,8 @@ Then in the addon menu enable: **VDW**, **VCB** and **VCB_Options**
 When you logged in the game you can enter in the configuration with two ways.
 1. With the slash command /vcb
 2. With the minimap addon button (the small Blizzard button near the minimap)
+
+---
+
+### Configuration
+https://github.com/Good-Mojo-Studio/voodoo-casting-bar/wiki/Options-for-the-Voodoo-Casting-Bar

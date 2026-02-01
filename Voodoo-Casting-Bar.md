@@ -39,3 +39,8 @@ When you logged in the game you can enter in the configuration with two ways.
 
 ### Configuration
 https://github.com/Good-Mojo-Studio/voodoo-casting-bar/wiki/Options-for-the-Voodoo-Casting-Bar
+
+---
+
+### Full Change Log
+https://github.com/Good-Mojo-Studio/voodoo-casting-bar/wiki/Full-Change-Log

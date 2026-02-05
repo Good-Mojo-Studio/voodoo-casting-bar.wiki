@@ -22,10 +22,6 @@ These have the same options.
 3. 'Sec' (If the word 'Sec' should be shown)
    - Show
    - Hide
-4. Direction (What direction the time/numbers should have)
-   - Ascending
-   - Descending
-   - Both ('Both' means that the timer, would be ascending while casting, and would be descending while channeling.)
 ### Status Bar (Which refers to the "inside" of the bar) and Bar Border
 These have the same options.
 
@@ -103,10 +99,6 @@ These have the same options.
 3. 'Sec' (If the word 'Sec' should be shown)
    - Show
    - Hide
-4. Direction (What direction the time/numbers should have)
-   - Ascending
-   - Descending
-   - Both ('Both' means that the timer, would be ascending while casting, and would be descending while channeling.)
 ### Status Bar (Which refers to the "inside" of the bar) and Bar Border
 These have the same options.
 
@@ -137,7 +129,6 @@ Shield Icon (It refers to small shield icon when the Target, Focus, Boss, Arena 
 9. Locking
    - Locked: Attach the cast bar to the Target, Focus, Boss, Arena frame.
    - Unlocked: Unlocks the cast bar and you can move it anywhere.
-   - S.U.F: Makes VCB to work with Shadowed Unit Frame.
 
 ---
 

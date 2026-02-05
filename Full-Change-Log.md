@@ -1,3 +1,14 @@
+## Version 2.00.03
+- Directions of the casting time has been removed; they were causing a lot of troubles cause of the secrets
+- 'S.U.F' option has been removed because of the sercret values
+- Some minor changes in UI of options; Notes have something to say
+- Bug has been exterminated; the icons of the spell should now be shown properly
+
+### Known Issues
+- Spell School coloring is currently not working. A fix is planned.
+
+---
+
 ## Version 2.00.02
 - Bug has been exterminated; Spell’s name should be shown properly.
 - Bug has been exterminated; For the new users, VCB won't send the message ‘castarbarColor is not Working!’ in their chat.

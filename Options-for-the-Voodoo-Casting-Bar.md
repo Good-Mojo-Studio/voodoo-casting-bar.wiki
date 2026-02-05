@@ -1,5 +1,5 @@
 ## Player Cast Bar Options
-![World_of_Warcraft-2026-02-01_Player](https://github.com/user-attachments/assets/9794e755-6edc-4d8b-aba5-b7b9219b13c9)
+![VCB_Options_Player](https://github.com/user-attachments/assets/38485d20-3287-4cd1-aae8-eea7b7f8ea85)
 
 ### Current Cast Time, Total Cast Time and Cast Time (Current/Total)
 These have the same options.
@@ -75,7 +75,7 @@ It refers to the ticks that some channeling spells have.
 ---
 
 ## Target, Focus, Boss, Arena Cast Bar Options
-![World_of_Warcraft-2026-02-01_Target](https://github.com/user-attachments/assets/61526e79-192f-4f5b-9b50-7c2d93430b5b)
+![VCB_Options_Target](https://github.com/user-attachments/assets/345f378e-6f5e-447a-894d-e5df51aef71d)
 
 These have the same options
 ### Current Cast Time, Total Cast Time and Cast Time (Current/Total)

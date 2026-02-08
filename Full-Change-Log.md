@@ -1,3 +1,10 @@
+## Version 2.00.04
+- Directions of the casting time have returned; now you can choose for the player, target, focus, etc the direction of the time.
+- Lag / Latency bar became more accurate.
+- Bug has been exterminated; the hero icon for the GCD should now work properly and will show the actual icon of the hero of your talents.
+
+---
+
 ## Version 2.00.03
 - Directions of the casting time has been removed; they were causing a lot of troubles cause of the secrets
 - 'S.U.F' option has been removed because of the sercret values

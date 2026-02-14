@@ -1,3 +1,10 @@
+## Version 2.01.00
+- Bugs have been exterminated; No more lua errors.
+- New option: Now, you chose the bordertext to be visible at top or bottom of the bar, or not all.
+- Bug has been exterminated; Shield will work properly, now (hopefully)
+
+---
+
 ## Version 2.00.04
 - Directions of the casting time have returned; now you can choose for the player, target, focus, etc the direction of the time.
 - Lag / Latency bar became more accurate.

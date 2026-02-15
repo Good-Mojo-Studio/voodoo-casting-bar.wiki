@@ -1,3 +1,9 @@
+## Version 2.01.01
+- Some minor changes over the UI of options.
+- Some minor changes over the Border Text.
+
+---
+
 ## Version 2.01.00
 - Bugs have been exterminated; No more lua errors.
 - New option: Now, you chose the bordertext to be visible at top or bottom of the bar, or not all.

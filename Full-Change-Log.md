@@ -1,3 +1,9 @@
+## Version 2.01.02
+- Some minor changes over options; try to be friendly with memory.
+- Some minor changes over the player, target and focus bar; try to be friendly with cpu.
+
+---
+
 ## Version 2.01.01
 - Some minor changes over the UI of options.
 - Some minor changes over the Border Text.

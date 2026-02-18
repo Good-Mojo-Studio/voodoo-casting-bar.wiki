@@ -1,3 +1,20 @@
+## Version 2.01.05
+- Spell School Color is back.
+- Bug has been exterminated; VCB won't send the message 'classic'.
+- Bug has been exterminated; ticks of the spell will no hide properly.
+- Bug has been exterminated; try to avoid conflicts with other addons.
+- Bugs have been exterminated; no more lua errors when you choose class color, Voidform and Void Blast are colored correctly.
+
+---
+
+## Version 2.01.04
+- Spell School Color is back.
+- Bug has been exterminated; VCB won't send the message 'classic'.
+- Bug has been exterminated; ticks of the spell will no hide properly.
+- Bug has been exterminated; try to avoid conflicts with other addons.
+
+---
+
 ## Version 2.01.03
 - Spell School Color is back.
 - Bug has been exterminated; VCB won't send the message 'classic'.

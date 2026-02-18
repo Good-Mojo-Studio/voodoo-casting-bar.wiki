@@ -1,3 +1,10 @@
+## Version 2.01.03
+- Spell School Color is back.
+- Bug has been exterminated; VCB won't send the message 'classic'.
+- Bug has been exterminated; ticks of the spell will no hide properly.
+
+---
+
 ## Version 2.01.02
 - Some minor changes over options; try to be friendly with memory.
 - Some minor changes over the player, target and focus bar; try to be friendly with cpu.

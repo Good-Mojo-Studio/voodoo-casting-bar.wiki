@@ -1,3 +1,13 @@
+## Version 2.01.06
+- Some minor changes over the Target and Focus cast bars.
+- Removed the option of coloring the border to spell school.
+- Bugs have been exterminated; Radiance and Penance are colored correctly.
+
+### Known Issues
+- Texts are not shown on Boss cast bar. A fix is planned.
+
+---
+
 ## Version 2.01.05
 - Spell School Color is back.
 - Bug has been exterminated; VCB won't send the message 'classic'.

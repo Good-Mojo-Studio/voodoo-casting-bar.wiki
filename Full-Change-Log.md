@@ -1,3 +1,14 @@
+## Version 2.02.01
+- Bugs have been exterminated; Cast bar is beautiful again. (hopefully)
+- Player, Target and Focus cast bar became resizable.
+- Now you can choose to change the color of the bar for the target and focus if your interrupting spell is on cooldown.
+- Now, when you unlock Target or Focus cast bar, they become totally independent, which means VCB will work with addons that handles Unit Frames.
+
+### Known Issues
+- Texts are not shown on Boss cast bar. A fix is planned.
+
+---
+
 ## Version 2.02.00
 - Player, Target and Focus cast bar became resizable.
 - Now you can choose to change the color of the bar for the target and focus if your interrupting spell is on cooldown.

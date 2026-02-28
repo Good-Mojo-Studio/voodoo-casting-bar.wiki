@@ -1,3 +1,8 @@
+## Version 2.02.02
+- Bugs have been exterminated; Icons, Shield, Spark should be shown properly now. Cast bar is beautiful again. (hopefully)
+
+---
+
 ## Version 2.02.01
 - Bugs have been exterminated; Cast bar is beautiful again. (hopefully)
 - Player, Target and Focus cast bar became resizable.

@@ -1,3 +1,8 @@
+## Version 2.02.03
+- Bugs have been exterminated; Icons, Shield, Spark should be shown properly now. Focus cast bar is beautiful again.
+
+---
+
 ## Version 2.02.02
 - Bugs have been exterminated; Icons, Shield, Spark should be shown properly now. Cast bar is beautiful again. (hopefully)
 

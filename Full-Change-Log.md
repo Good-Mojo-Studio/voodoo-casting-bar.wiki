@@ -1,3 +1,10 @@
+## Version 2.02.04
+- Bugs have been exterminated; Texts, Icons, Shield, Spark should be shown properly now on Boss and Arena cast bars.
+- Bug has been exterminated; Fix the shield icon at player cast bar.
+- Tidy up the options UI.
+
+---
+
 ## Version 2.02.03
 - Bugs have been exterminated; Icons, Shield, Spark should be shown properly now. Focus cast bar is beautiful again.
 

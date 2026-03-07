@@ -1,3 +1,10 @@
+## Version 2.02.05
+- Bug has been exterminated; width and height won't change when you enter an instance or changing zones.
+- Bug has been exterminated; Lag-bar will behave better when you are crafting.
+- Some minor changes over the options UI.
+
+---
+
 ## Version 2.02.04
 - Bugs have been exterminated; Texts, Icons, Shield, Spark should be shown properly now on Boss and Arena cast bars.
 - Bug has been exterminated; Fix the shield icon at player cast bar.

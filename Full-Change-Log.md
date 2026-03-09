@@ -1,3 +1,9 @@
+## Version 2.02.06
+- Some minor corrections over the Tool Tip while you're in the options.
+- Mass Dispel should be colored correctly.
+
+---
+
 ## Version 2.02.05
 - Bug has been exterminated; width and height won't change when you enter an instance or changing zones.
 - Bug has been exterminated; Lag-bar will behave better when you are crafting.

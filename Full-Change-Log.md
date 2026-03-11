@@ -1,3 +1,14 @@
+## Version 2.02.07
+- Some minor changes.
+- When Spell School color is active;
+   - When you cast a mount the bar will drop into the default color.
+   - Kyrian, Night Fae, Necrolord hearthstones will be colored according to their factions colors. (more will come)
+   - Dalaran hearthstone will be colored in the color of arcane. (I think there is no need to explain)
+   - Base, Garrison, hearthstone will be colored to the default.
+   - Woodchopping, Herbalism, Mining and Fishing will be colored according to their colors. (more will come)
+
+---
+
 ## Version 2.02.06
 - Some minor corrections over the Tool Tip while you're in the options.
 - Mass Dispel should be colored correctly.

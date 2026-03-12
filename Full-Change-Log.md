@@ -1,3 +1,8 @@
+## Version 2.02.08
+- Some minor corrections when Spell School color is active.
+
+---
+
 ## Version 2.02.07
 - Some minor changes.
 - When Spell School color is active;

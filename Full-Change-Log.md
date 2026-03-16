@@ -1,3 +1,10 @@
+## Version 2.02.09
+- Some minor corrections and changes over Boss and Arena cast bars.
+- Bug has been exterminated; no more lua errors when using the option "default" bar on GCD.
+- Bug has been exterminated; Glacial Spike should be colored correctly.
+
+---
+
 ## Version 2.02.08
 - Some minor corrections when Spell School color is active.
 

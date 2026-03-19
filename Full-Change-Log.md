@@ -1,3 +1,13 @@
+## Version 2.02.10
+- Some minor changes.
+- Global Cooldown got extra mojo;
+   - 3 new styles to choose from.
+   - GCD can be an icon like a class icon, or a faction icon, or a hero icon and it can be moved around the Player Cast Bar.
+   - GCD can be a bar; a small one that you can color it, change the border or change the filling way of the bar, and also it can be moved around the Player Cast Bar.
+   - GCD can be an Instant Cast Bar; it will be placed where the Player Cast Bar is and will appear when you cast an instant spell, you can choose to follow the Player Cast Bar Setting or choose different setting for it.
+
+---
+
 ## Version 2.02.09
 - Some minor corrections and changes over Boss and Arena cast bars.
 - Bug has been exterminated; no more lua errors when using the option "default" bar on GCD.

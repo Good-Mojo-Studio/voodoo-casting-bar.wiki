@@ -1,3 +1,10 @@
+## Version 2.02.11
+- Some minor changes.
+- Fixing the spells school color.
+- Taking care of the saved variables.
+
+---
+
 ## Version 2.02.10
 - Some minor changes.
 - Global Cooldown got extra mojo;

@@ -1,3 +1,10 @@
+## Version 2.02.12
+- Fixing the spells school color.
+- Taking care of the saved variables.
+- Minor hotfix for the instant cast bar.
+
+---
+
 ## Version 2.02.11
 - Some minor changes.
 - Fixing the spells school color.

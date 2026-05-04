@@ -3,7 +3,7 @@
 - Instant cast bar will fade out as a proper cast bar
 - GCD bar will also fade out as a proper cast bar
 
---
+---
 
 ## Version 2.02.13
 - Cleaning up the files. VCB tires to be slimmer.

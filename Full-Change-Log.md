@@ -1,3 +1,15 @@
+## Version 2.02.14
+- Minor changes over the .toc file
+- Instant cast bar will fade out as a proper cast bar
+- GCD bar will also fade out as a proper cast bar
+
+--
+
+## Version 2.02.13
+- Cleaning up the files. VCB tires to be slimmer.
+
+---
+
 ## Version 2.02.12
 - Fixing the spells school color.
 - Taking care of the saved variables.

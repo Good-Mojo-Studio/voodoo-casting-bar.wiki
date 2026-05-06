@@ -1,3 +1,8 @@
+## Version 2.02.15
+- Cleaning up the file VCB_Player.lua, VCB tires to be slimmer.
+
+---
+
 ## Version 2.02.14
 - Minor changes over the .toc file
 - Instant cast bar will fade out as a proper cast bar

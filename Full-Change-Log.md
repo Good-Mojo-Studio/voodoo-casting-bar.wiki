@@ -1,3 +1,8 @@
+## Version 2.02.16
+- The IDs of the abilities have been gathered, all the abilities will be colored according to their spell school, if you choose the Spell School Color option. (more to come)
+
+---
+
 ## Version 2.02.15
 - Cleaning up the file VCB_Player.lua, VCB tires to be slimmer.
 

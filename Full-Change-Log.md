@@ -1,3 +1,8 @@
+## Version 2.02.17
+- Bug has been exterminated; no more spam at your chat.
+
+---
+
 ## Version 2.02.16
 - The IDs of the abilities have been gathered, all the abilities will be colored according to their spell school, if you choose the Spell School Color option. (more to come)
 

@@ -1,3 +1,8 @@
+## Version 2.02.18
+- Some minor changes over the variables
+
+---
+
 ## Version 2.02.17
 - Bug has been exterminated; no more spam at your chat.
 

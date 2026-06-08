@@ -1,3 +1,16 @@
+## Version 2.02.20
+- Bug has been exterminated; no more lua errors when joining in a group or changing specs
+- Bug has been exterminated; no more lua errors when opening the options
+- Some minor changes over the variables
+
+---
+
+## Version 2.02.19
+- Bug has been exterminated; no more lua errors when joining in a group or changing specs
+- Some minor changes over the variables
+
+---
+
 ## Version 2.02.18
 - Some minor changes over the variables
 

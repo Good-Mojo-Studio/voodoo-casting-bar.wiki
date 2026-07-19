@@ -1,3 +1,9 @@
+## Version 2.03.00
+- Some major changes over the Option's UI
+- VCB tires to be slimmer.
+
+---
+
 ## Version 2.02.20
 - Bug has been exterminated; no more lua errors when joining in a group or changing specs
 - Bug has been exterminated; no more lua errors when opening the options

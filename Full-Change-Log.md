@@ -1,3 +1,8 @@
+## Version 2.03.01
+- Bug extermination; Some minor fixes over the Instant Cast bar
+
+---
+
 ## Version 2.03.00
 - Some major changes over the Option's UI
 - VCB tires to be slimmer.

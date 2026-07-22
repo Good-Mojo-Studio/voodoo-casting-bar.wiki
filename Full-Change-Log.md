@@ -1,3 +1,8 @@
+## Version 2.03.02
+- Some minor changes over the Options code; VCB tires to be slimmer
+
+---
+
 ## Version 2.03.01
 - Bug extermination; Some minor fixes over the Instant Cast bar
 

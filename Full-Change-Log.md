@@ -1,3 +1,8 @@
+## Version 2.03.04
+- Some minor changes over the Options UI (once more); VCB tires to be prettier
+
+---
+
 ## Version 2.03.03
 - Some minor changes over the Options code (once more); VCB tires to be slimmer
 

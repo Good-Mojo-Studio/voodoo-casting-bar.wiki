@@ -1,3 +1,9 @@
+## Version 2.03.05
+- .toc files have been updated; Addon works with version: 12.01.00
+- Bug extermination; no more lua errors for the target, focus, arena and boss castbars
+
+---
+
 ## Version 2.03.04
 - Some minor changes over the Options UI (once more); VCB tires to be prettier
 

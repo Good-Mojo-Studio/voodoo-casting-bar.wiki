@@ -1,3 +1,8 @@
+## Version 2.03.06
+- Bug extermination; the ticks of the channeling spells now follows the height of the bar.
+
+---
+
 ## Version 2.03.05
 - .toc files have been updated; Addon works with version: 12.01.00
 - Bug extermination; no more lua errors for the target, focus, arena and boss castbars
